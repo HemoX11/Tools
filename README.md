@@ -1,2 +1,2 @@
 # Tools
-usefull tools which i used sometime 
+Just Tools which are handy as of now and it help rather and manaully doing things 
